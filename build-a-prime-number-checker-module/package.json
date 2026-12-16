@@ -1,0 +1,13 @@
+{
+  "name": "prime-checker",
+  "version": "1.0.0",
+  "description": "A prime number checker package, to check if a number is a prime number or not.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["prime", "number", "checker", "npm"],
+  "author": "Fionn Ross",
+  "license": "MIT",
+  "type": "commonjs"
+}
